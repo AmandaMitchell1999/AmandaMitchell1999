@@ -1,16 +1,15 @@
-## Hi there 👋
+# Howdy, I'm AmandaMitchell1999
 
-<!--
-**AmandaMitchell1999/AmandaMitchell1999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer · C & Linux
 
-Here are some ideas to get you started:
+> Data scientist | Python & Django. Into comics and origami. Speaks Korean & Catalan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building an open-source library
+- 🌱 Learning Slovak and Vietnamese
+- 💬 Ask me about self-hosting
+- ⚡ I learned Git before I learned HTML.
+- Loves indie games and comics
+- Collecting hobbies faster than time
+- 📚 Learning Scala and SQL
+- 🧪 Exploring testing
+- 🔨 Building a notes app
